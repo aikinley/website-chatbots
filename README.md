@@ -5,7 +5,7 @@ Two tables for anyone choosing or replacing a chatbot on a website:
 1. [What the free plans really include](#free-plans)
 2. [Which chat tools are closing, and when](#closing-dates)
 
-Also here: [adding a chatbot to a site built with ChatGPT Sites](#adding-a-chatbot-to-a-site-built-with-chatgpt-sites)
+Also here: [adding a chatbot to a site built with ChatGPT Sites](#adding-a-chatbot-to-a-site-built-with-chatgpt-sites) and [to Google Sites](#adding-a-chatbot-to-google-sites)
 
 Read from each company's own page on 27 and 28 December 2026. Plans change often, so check before you build on one.
 
@@ -61,6 +61,18 @@ OpenAI's site builder has no chatbot setting, but you can ask ChatGPT to add one
 - I found no chatbot on any of them. 12 linked to WhatsApp.
 
 The message to paste, and what to check afterwards: [chatbot on a ChatGPT Site](https://saavos.com/integrations/chatgpt-sites). It's my guide and uses Saavos, but the message works for any chatbot that installs with one script tag.
+
+## Adding a chatbot to Google Sites
+
+Most chatbots give you a line of code for a floating button. In Google Sites that code runs inside a small frame, so the button stays trapped there. I tested this with my own chatbot on 28 December 2026.
+
+What works is a chat page with its own web address:
+
+1. In the editor, choose **Insert**, then **Embed**, then **By URL**.
+2. Paste the address of your chatbot's full-page or embed view. It has to allow being shown inside another site.
+3. Make the box tall enough for a conversation, then publish.
+
+The chat then sits in the page, so visitors see it only on the pages where you add it. I checked that the chat loads this way, not a full conversation. My longer guide uses Saavos: [chatbot on Google Sites](https://saavos.com/integrations/google-sites).
 
 ## Corrections
 
