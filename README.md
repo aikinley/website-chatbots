@@ -5,6 +5,8 @@ Two tables for anyone choosing or replacing a chatbot on a website:
 1. [What the free plans really include](#free-plans)
 2. [Which chat tools are closing, and when](#closing-dates)
 
+Also here: [adding a chatbot to a site built with ChatGPT Sites](#adding-a-chatbot-to-a-site-built-with-chatgpt-sites)
+
 Read from each company's own page on 27 and 28 December 2026. Plans change often, so check before you build on one.
 
 **Who keeps this list:** I make [Saavos](https://saavos.com), one of the tools below, so I gain if you pick it. Some of the free plans here are bigger than mine.
@@ -49,6 +51,16 @@ Longer version: [free AI chatbots compared](https://saavos.com/blog/free-ai-chat
 | [Zendesk Chat](https://support.zendesk.com/hc/en-us/articles/10934638765466) | 31 January 2028 | Suite accounts move to Zendesk messaging. Chat-only plans can't move yet | [Zendesk](https://support.zendesk.com/hc/en-us/articles/10837219795226), [Saavos](https://saavos.com/compare/zendesk-chat) |
 
 Not sure which chat tool your website uses? This [free checker](https://saavos.com/tools/website-chatbot-checker) reads the page and names it, with no sign-up.
+
+## Adding a chatbot to a site built with ChatGPT Sites
+
+OpenAI's site builder has no chatbot setting, but you can ask ChatGPT to add one line of code to every page. On 28 December 2026 I checked 16 public ChatGPT Sites, most of them small businesses:
+
+- None blocked a chatbot's code.
+- 15 had text that a chatbot can read. The other loads its text in a way a page reader can't see.
+- I found no chatbot on any of them. 12 linked to WhatsApp.
+
+The message to paste, and what to check afterwards: [chatbot on a ChatGPT Site](https://saavos.com/integrations/chatgpt-sites). It's my guide and uses Saavos, but the message works for any chatbot that installs with one script tag.
 
 ## Corrections
 
