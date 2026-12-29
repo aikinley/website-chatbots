@@ -18,7 +18,7 @@ Read from each company's own page on 27 and 28 December 2026. Plans change often
 | [BotPenguin](https://botpenguin.com/pricing) | 1,000 messages a month | 1 | ₹2,000 (price shown in India), for 3,000 messages |
 | [Conferbot](https://www.conferbot.com/pricing) | Within 600 chats a month | 2 | $19 for 2,000 chats |
 | [Chatling](https://chatling.ai/pricing) | 200 AI credits a month | 1 | $25 for 1,750 credits |
-| [Saavos](https://saavos.com/pricing) (mine) | 100 messages a month, up to 5 a day | 1 | $9 for 1,000 messages |
+| [Saavos](https://saavos.com/pricing) (mine) | 100 messages a month, up to 5 a day | 1 | $9 for 1,000 messages, or $49 once [on AppSumo](https://appsumo.com/products/saavos/) |
 | [Denser](https://denser.ai/pricing/) | 50 questions a month | 1 | $39 for 1,500 questions |
 | [Tidio](https://www.tidio.com/pricing/) | 50 conversations in total, not per month | Live chat included | $39 for 50 conversations |
 | [Crisp](https://crisp.chat/en/pricing/) | None | Live chat included | $45, with $5 of AI credits |
